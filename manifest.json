@@ -1,0 +1,9 @@
+{
+  "id": "workspace-autosave",
+  "name": "Workspace Autosave",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Auto-save workspace layout on change, auto-load on startup.",
+  "author": "Kevin",
+  "isDesktopOnly": false
+}
